@@ -50,7 +50,7 @@ alphabet, please let us know.
 }
 \examples{
 # Constructing ModDNAString containing an m6A and a dihydrouridine
-mr1 <- ModRNAString("AGCU`D")
+mr1 <- ModRNAString("AGCUЖD")
 mr1
 
 # the alphabet of the ModRNAString class

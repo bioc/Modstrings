@@ -6,8 +6,7 @@
 \alias{ModString,MaskedModString-method}
 \alias{ModString,AsIs-method}
 \alias{ModString,ModString-method}
-\alias{ModString,XString-method}
-\alias{ModString,character-method}
+\alias{ModString,XString-methodModString,character-method}
 \alias{ModString,factor-method}
 \alias{as.character,ModString-method}
 \alias{as.vector,ModString-method}

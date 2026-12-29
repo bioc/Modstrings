@@ -71,7 +71,7 @@ test_that("Sequence changes:",{
   expect_equal(as.character(actual),"\"7T'")
   seq <- ModRNAString("AGUC")
   actual <- modifyNucleotides(seq,c(1,2,3,4),c("m1A","m7G","D","m3C"))
-  expect_equal(as.character(actual),"\"7D'")
+  expect_equal(as.character(actual),"Ѣ7DЩ")
   #
   expect_error(modifyNucleotides(ModDNAStringSet(),
                                  matrix(rep(c(TRUE,TRUE,FALSE,TRUE),2),
@@ -126,7 +126,7 @@ test_that("Sequence changes:",{
                                      byrow = TRUE),
                               list(c("m1A","m7G","D","m3C"),
                                    c("m1A","m7G","D","m3C")))
-  expect_equal(as.character(actual),c("\"7D'","\"7D'"))
+  expect_equal(as.character(actual),c("Ѣ7DЩ","Ѣ7DЩ"))
   #
   set <- ModDNAStringSet(c("AGTC","AGTC"))
   expect_error(modifyNucleotides(set,
@@ -174,7 +174,7 @@ test_that("Sequence changes:",{
   rnaTestSeq <- paste(alphabet(ModRNAString())[1:16], collapse = "")
   seq <- ModRNAString(rnaTestSeq)
   actual <- extractAt(seq,IRanges::IRanges(13,16))
-  expect_equal(as.character(actual),"\"KO]")
+  expect_equal(as.character(actual),"ѢKO]")
   #
   dnaTestSeq <- paste(alphabet(ModDNAString())[11:19], collapse = "")
   seq <- ModDNAString(dnaTestSeq)

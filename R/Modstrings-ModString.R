@@ -6,12 +6,7 @@ NULL
 # - .charToModString
 
 #' @name ModString
-#' @aliases ModString,MaskedModString-method ModString,AsIs-method 
-#' ModString,ModString-method ModString,XString-method 
-#' ModString,character-method ModString,factor-method
-#' as.character,ModString-method as.vector,ModString-method
-#' ==,ModString,ModString-method ==,ModString,XString-method
-#' ==,XString,ModString-method
+#' @aliases ModString,MaskedModString-method ModString,AsIs-method ModString,ModString-method ModString,XString-methodModString,character-method ModString,factor-method as.character,ModString-method as.vector,ModString-method ==,ModString,ModString-method ==,ModString,XString-method ==,XString,ModString-method
 #' 
 #' @title ModString objects
 #' 
@@ -139,7 +134,7 @@ NULL
 #'
 #' @examples
 #' # Constructing ModDNAString containing an m6A and a dihydrouridine
-#' mr1 <- ModRNAString("AGCU`D")
+#' mr1 <- ModRNAString("AGCUЖD")
 #' mr1
 #' 
 #' # the alphabet of the ModRNAString class

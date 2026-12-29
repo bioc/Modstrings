@@ -8,13 +8,7 @@ NULL
 # - format (this dispatches to internal, which screws up the encoding)
 
 #' @name ModStringSet
-#' @aliases ModDNAStringSet ModRNAStringSet ModStringSet,ANY-method
-#' ModStringSet,AsIs-method ModStringSet,character-method
-#' ModStringSet,factor-method ModStringSet,ModString-method
-#' ModStringSet,ModStringSet-method ModStringSet,list-method
-#' ModStringSet,missing-method as.character,ModStringSet-method
-#' show,ModStringSet-method ==,ModStringSet,ModStringSet-method 
-#' ==,ModStringSet,XStringSet-method ==,XStringSet,ModStringSet-method
+#' @aliases ModDNAStringSet ModRNAStringSet ModStringSet,ANY-method ModStringSet,AsIs-method ModStringSet,character-method ModStringSet,factor-method ModStringSet,ModString-method ModStringSet,ModStringSet-method ModStringSet,list-method ModStringSet,missing-method as.character,ModStringSet-method show,ModStringSet-method ==,ModStringSet,ModStringSet-method ==,ModStringSet,XStringSet-method ==,XStringSet,ModStringSet-method
 #' 
 #' @title ModStringSet objects
 #'  
@@ -55,12 +49,12 @@ NULL
 #' m1
 #' 
 #' # converting to DNAStringSet
-# d1 <- DNAStringSet(m1)
-# d2 <- as(m1,"DNAStringSet")
-# stopifnot(d1 == d2)
+#' d1 <- DNAStringSet(m1)
+#' d2 <- as(m1,"DNAStringSet")
+#' stopifnot(d1 == d2)
 #' 
 #' # Constructing ModRNAStringSet containing an m6A
-#' m2 <- ModRNAStringSet(c("AGCU`","AGCU`"))
+#' m2 <- ModRNAStringSet(c("AGCUR","AGCUR"))
 #' m2
 NULL
 

@@ -10,19 +10,13 @@
 \alias{XString,ModString-method}
 \alias{seqtype<-,ModStringSet-method}
 \alias{XStringSet,ModStringSet-method}
-\alias{modsRNA}
-\alias{modsDNA}
 \alias{MOD_RNA_DICT_MODOMICS}
 \alias{MOD_RNA_DICT_TRNADB}
 \title{Modstrings internals}
 \format{
-An object of class \code{DFrame} with 162 rows and 9 columns.
+An object of class \code{DFrame} with 184 rows and 3 columns.
 
-An object of class \code{DFrame} with 47 rows and 5 columns.
-
-An object of class \code{DFrame} with 170 rows and 3 columns.
-
-An object of class \code{DFrame} with 60 rows and 3 columns.
+An object of class \code{DFrame} with 89 rows and 3 columns.
 }
 \usage{
 \S4method{seqtype}{ModDNAString}(x)
@@ -36,10 +30,6 @@ An object of class \code{DFrame} with 60 rows and 3 columns.
 \S4method{seqtype}{ModStringSet}(x) <- value
 
 \S4method{XStringSet}{ModStringSet}(seqtype, x, start = NA, end = NA, width = NA, use.names = TRUE)
-
-data(modsRNA)
-
-data(modsDNA)
 
 data(MOD_RNA_DICT_MODOMICS)
 

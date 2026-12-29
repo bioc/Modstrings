@@ -1,60 +1,90 @@
-H	xA	unknown modified adenosine
-"	m1A	1-methyladenosine
-/	m2A	2-methyladenosine
-+	i6A	N6-isopentenyladenosine
-*	ms2i6A	2-methylthio-N6-isopentenyladenosine
-=	m6A	N6-methyladenosine
-6	t6A	N6-threonylcarbamoyladenosine
-E	m6t6A	N6-methyl-N6-threonylcarbamoyladenosine
-[	ms2t6A	2-methylthio-N6-threonylcarbamoyladenosine
-:	Am	2'-O-methyladenosine
-I	I	inosine
-O	m1I	1-methylinosine
-^	Ar(p)	2'-O-ribosyladenosine (phosphat)
-`	io6A	N6-(cis-hydroxyisopentenyl)adenosine
-<	xC	unknown modified cytidine
-%	s2C	2-thiocytidine
-B	Cm	2'-O-methylcytidine
-M	ac4C	N4-acetylcytidine
-?	m5C	5-methylcytidine
-'	m3C	3-methylcytidine
-}	k2C	lysidine
->	f5C	5-formylcytidin
-?	f5Cm	2-O-methyl-5-formylcytidin
-;	xG	unknown modified guanosine
-K	m1G	1-methylguanosine
-L	m2G	N2-methylguanosine
-#	Gm	2'-O-methylguanosine
-R	m2,2G	N2,N2-dimethylguanosine
-|	m2,2Gm	N2,N2,2'-O-trimethylguanosine
-7	m7G	7-methylguanosine
-(	fa7d7G	archaeosine
-Q	Q	queuosine
-8	manQ	mannosyl-queuosine
-9	galQ	galactosyl-queuosine
-Y	yW	wybutosine
-W	o2yW	peroxywybutosine
-N	xU	unknown modified uridine
-{	mnm5U	5-methylaminomethyluridine
-2	s2U	2-thiouridine
-J	Um	2'-O-methyluridine
-4	s4U	4-thiouridine
-&	ncm5U	5-carbamoylmethyluridine
-1	mcm5U	5-methoxycarbonylmethyluridine
-S	mnm5s2U	5-methylaminomethyl-2-thiouridine
-3	mcm5s2U	5-methoxycarbonylmethyl-2-thiouridine
-V	cmo5U	uridine 5-oxyacetic acid
-5	mo5U	5-methoxyuridine
-!	cmnm5U	5-carboxymethylaminomethyluridine
-$	cmnm5s2U	5-carboxymethylaminomethyl-2-thiouridine
-X	acp3U	3-(3-amino-3-carboxypropyl)uridine
-,	mchm5U	5-(carboxyhydroxymethyl)uridinemethyl ester
-)	cmnm5Um	5-carboxymethylaminomethyl-2'-O-methyluridine
-~	ncm5Um	5-carbamoylmethyl-2'-O-methyluridine
-D	D	dihydrouridine
-P	Y	pseudouridine
-]	m1Y	1-methylpseudouridine
-Z	Ym	2'-O-methylpseudouridine
-T	m5U	ribosylthymine
-F	m5s2U	5-methyl-2-thiouridine
-\	m5Um	5, 2'-O-dimethyluridine
+abbrev	short_name	name	modomics_code	modomics_number	orig_base
+H	xA	unknown modified adenosine	H	72	A
+"	m1A	1-methyladenosine	Ѣ	83	A
+/	m2A	2-methyladenosine	ɿ	37	A
++	i6A	N6-isopentenyladenosine	Ч	56	A
+*	ms2i6A	2-methylthio-N6-isopentenyladenosine	*	51	A
+=	m6A	N6-methyladenosine	Ж	96	A
+6	t6A	N6-threonylcarbamoyladenosine	6	130	A
+E	m6t6A	N6-methyl-N6-threonylcarbamoyladenosine	E	16	A
+[	ms2t6A	2-methylthio-N6-threonylcarbamoyladenosine	[	55	A
+:	Am	2'-O-methyladenosine	ʍ	127	A
+I	I	inosine	I	113	A
+O	m1I	1-methylinosine	O	26	A
+^	Ar(p)	2'-O-ribosyladenosine (phosphat)	ʩ	20	A
+`	io6A	N6-(cis-hydroxyisopentenyl)adenosine	Ỽ	10	A
+<	xC	unknown modified cytidine	Ѵ	70	C
+%	s2C	2-thiocytidine	ʤ	92	C
+B	Cm	2'-O-methylcytidine	B	84	C
+M	ac4C	N4-acetylcytidine	M	81	C
+?	m5C	5-methylcytidine	?	18	C
+'	m3C	3-methylcytidine	Щ	52	C
+}	k2C	lysidine	}	101	C
+>	f5C	5-formylcytidin	>	31	C
+?	m5C	2-O-methyl-5-formylcytidin	°	104	C
+;	xG	unknown modified guanosine	ʆ	66	G
+K	m1G	1-methylguanosine	K	22	G
+L	m2G	N2-methylguanosine	L	36	G
+#	Gm	2'-O-methylguanosine	#	28	G
+R	m2,2G	N2,N2-dimethylguanosine	R	13	G
+|	m2,2Gm	N2,N2,2'-O-trimethylguanosine	|	40	G
+7	m7G	7-methylguanosine	7	116	G
+(	G+	archaeosine	(	99	G
+Q	Q	queuosine	Q	65	G
+8	manQ	mannosyl-queuosine	8	90	G
+9	galQ	galactosyl-queuosine	9	86	G
+Y	yW	wybutosine	Y	30	G
+W	o2yW	peroxywybutosine	W	121	G
+N	xU	unknown modified uridine	N	76	U
+{	mnm5U	5-methylaminomethyluridine	{	129	U
+2	s2U	2-thiouridine	2	100	U
+J	Um	2'-O-methyluridine	J	50	U
+4	s4U	4-thiouridine	4	7	U
+&	ncm5U	5-carbamoylmethyluridine	&	43	U
+1	mcm5U	5-methoxycarbonylmethyluridine	1	27	U
+S	mnm5s2U	5-methylaminomethyl-2-thiouridine	S	110	U
+3	mcm5s2U	5-methoxycarbonylmethyl-2-thiouridine	3	68	U
+V	cmo5U	uridine 5-oxyacetic acid	V	47	U
+5	mo5U	5-methoxyuridine	5	74	U
+!	cmnm5U	5-carboxymethylaminomethyluridine	!	87	U
+$	cmnm5s2U	5-carboxymethylaminomethyl-2-thiouridine	$	45	U
+°	f5Cm	5-formyl-2’-O-methylcytidine	°	104	C
+X	acp3U	3-(3-amino-3-carboxypropyl)uridine	X	75	U
+,	mchm5U	5-(carboxyhydroxymethyl)uridinemethyl ester	ɮ	85	U
+)	cmnm5Um	5-carboxymethylaminomethyl-2'-O-methyluridine	)	23	U
+~	ncm5Um	5-carbamoylmethyl-2'-O-methyluridine	~	29	U
+D	D	dihydrouridine	D	14	U
+P	Y	pseudouridine	P	118	U
+]	m1Y	1-methylpseudouridine	]	88	U
+Z	Ym	2'-O-methylpseudouridine	Z	103	U
+T	m5U	ribosylthymine	T	12	U
+F	m5s2U	5-methyl-2-thiouridine	F	3	U
+\	m5Um	5, 2'-O-dimethyluridine	Ħ	122	U
+≠	ms2io6A	2-methylthio-N6-(cis-hydroxyisopentenyl) adenosine	≠	126	A
+∃	tm5s2U	5-taurinomethyl-2-thiouridine	ƕ	91	U
+Ê	tm5U	5-taurinomethyluridine	ʭ	21	U
+.	N	any ribonucleoside residue	.	140	.
+⊄	gluQ	glutamyl-queuosine	⊄	42	G
+@	xX	unknown modification	Ѯ	98	.
+ℑ	Gr(p)	2'-O-ribosylguanosine (phosphate)	ℑ	34	G
+ɐ	pA2’3’cp	adenosine-5'-phosphate-2',3'-cyclic phosphate	Ҕ	215	A
+ɤ	yW	wybutosine[C15(S)]-5'-monophosphate	ϓ	244	G
+ã	12A	2-METHYLTHIO-N6-(AMINOCARBONYL-L-THREONYL)-ADENOSINE-5'-MONOPHOSPHATE	NA	NA	A
+"	m1A	6-HYDRO-1-METHYLADENOSINE-5'-MONOPHOSPHATE	Ѣ	83	A
+ʁ	1RN	(E)-N-{[4-oxo-1-(5-O-phosphono-beta-D-arabinofuranosyl)-2-thioxo-1,2,3,4-tetrahydropyrimidin-5-yl]methylidene}glycine	㑆	307	.
+ů	3AU	3-[(3S)-3-amino-3-carboxypropyl]uridine 5'-(dihydrogen phosphate)	NA	NA	U
+λ	m4Cm	4N,O2'-METHYLCYTIDINE-5'-MONOPHOSPHATE	λ	208	C
+ɨ	7S3	1-methyl inosinic acid	NA	NA	.
+ǟ	8AN	3'-amino-3'-deoxyadenosine 5'-(dihydrogen phosphate)	㐓	271	A
+ū	m5s2U	5-METHYL-2-THIO-URIDINE-5'-MONOPHOSPHATE	F	399	U
+ù	ho5U	5-Hydroxyuridine 5'-phosphate	∝	360	U
+ŵ	A1L4U	5-methoxycarbonylmethyl-2-deoxouridine	NA	NA	U
+Ŵ	A1LZ3	methyl dihydrogen phosphite	NA	NA	.
+¿	C+	AGMATIDINE	¿	141	C
+ƴ	B8H	[(2~{R},3~{S},4~{R},5~{S})-5-[1-methyl-2,4-bis(oxidanylidene)pyrimidin-5-yl]-	㑓	258	.
+ȳ	C4J	(5S)-5-{3-[(3S)-3-amino-3-carboxypropyl]-1-methyl-2,4-dioxo-1,2,3,4-tetrahydropyrimidin-5-yl}-2,5-anhydro-1-O-phosphono-L-arabinitol	㑄	260	.
+Ⱥ	F3N	3'-deoxy-3'-(L-phenylalanylamino)adenosine 5'-(dihydrogen phosphate)	NA	NA	A
+ά	L3X	3'-deoxy-3'-(glycylamino)adenosine 5'-(dihydrogen phosphate)	NA	NA	A
+e	ct6A	cyclic N6-threonylcarbamoyladenosine 5'-monophosphate	e	413	A
+ğ	QUO	2-AMINO-7-DEAZA-(2”,3”-DIHYDROXY-CYCLOPENTYLAMINO)-GUANOSINE-5'-MONOPHOSPHATE	NA	NA	G
+ǣ	ZJS	N-(3-methylbut-2-en-1-yl)adenosine 5'-(dihydrogen phosphate)	NA	NA	A

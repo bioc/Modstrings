@@ -80,18 +80,19 @@ test_that("ModString separate/combine:",{
   expect_s4_class(mcols(actual)$non_unique,"CharacterList")
   expect_length(mcols(actual)$non_unique[[1L]], 1L)
   #
-  expect_equal(length(gr),145)
+  expect_equal(length(gr),192L)
   seq2 <- combineIntoModstrings(as(seq,"RNAString"),gr)
   expect_equal(as.character(seq2),as.character(seq))
   expect_s4_class(seq2,"ModRNAString")
   # separate GRanges
   gr_sep <- separate(gr)
   expect_s4_class(gr_sep, "GRanges")
-  expect_length(gr_sep,170L)
+  expect_length(gr_sep,204L)
   expect_equal(gr_sep[1:2]$mod,c("Am","m1A"))
   # combineModifications GRanges
   gr_comb <- combineModifications(gr_sep)
-  expect_true(all(gr == gr_comb))
+  # modifications which don't have nomenclature are dropped
+  expect_true(all(gr[1L:179L,] == gr_comb))
   #
   dnaTestSeq <- paste(alphabet(ModDNAString()), collapse = "")
   set <- ModDNAStringSet(c("A" = dnaTestSeq,
@@ -115,7 +116,7 @@ test_that("ModString separate/combine:",{
                            "B" = rnaTestSeq,
                            "C" = rnaTestSeq))
   gr <- separate(set)
-  expect_equal(length(gr),435)
+  expect_equal(length(gr),576L)
   #
   expect_error(combineIntoModstrings(as(set,"RNAStringSet"),
                                      GenomicRanges::GRangesList()),
@@ -123,8 +124,8 @@ test_that("ModString separate/combine:",{
   expect_error(combineIntoModstrings(unname(as(set,"RNAStringSet")),gr),
                "Names of XStringSet object do not match the seqnames")
   gr2 <- gr
-  end(gr2[1]) <- 200L
-  start(gr2[1]) <- 200L
+  end(gr2[1]) <- 220L
+  start(gr2[1]) <- 220L
   expect_error( combineIntoModstrings(as(set,"RNAStringSet"),gr2),
                 "Elements of the GRangesList object contain coordinates out")
   gr2 <- gr
@@ -173,13 +174,13 @@ test_that("ModString separate/combine:",{
   grl_sep <- separate(grl)
   expect_s4_class(grl_sep, "GRangesList")
   expect_length(grl_sep,length(grl))
-  expect_length(grl_sep[[1L]],170L)
-  expect_length(grl_sep[[2L]],170L)
-  expect_length(grl_sep[[3L]],170L)
+  expect_length(grl_sep[[1L]],204L)
+  expect_length(grl_sep[[2L]],204L)
+  expect_length(grl_sep[[3L]],204L)
   expect_equal(grl_sep[[1L]][1:2]$mod,c("Am","m1A"))
   # combineModifications GRangesList
   grl_comb <- combineModifications(grl_sep)
-  expect_true(all(all(grl == grl_comb)))
+  expect_true(all(all(grl[list(1:179,1:179,1:179)] == grl_comb)))
   #
   dnaTestSeq <- paste(alphabet(ModDNAString()), collapse = "")
   seq <- ModDNAString(dnaTestSeq)

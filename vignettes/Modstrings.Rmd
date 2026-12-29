@@ -100,7 +100,7 @@ head(nomenclature(ModRNAString()))
 r <- RNAString("ACGUG")
 mr2 <- modifyNucleotides(r,5L,"m7G")
 mr2
-mr3 <- modifyNucleotides(r,5L,"7G",nc.type = "nc")
+mr3 <- modifyNucleotides(r,5L,"2000000007G",nc.type = "nc")
 mr3
 ```
 
@@ -292,7 +292,7 @@ names(seq) <- names
 ```
 ```{r }
 # sanitize special characters to Modstrings equivalent
-seq <- sanitizeFromModomics(seq)
+seq <- sanitizeFromtRNAdb(seq)
 seq <- ModRNAStringSet(seq)
 seq
 ```

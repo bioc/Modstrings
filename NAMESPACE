@@ -47,6 +47,7 @@ exportMethods(XStringSet)
 exportMethods(alphabet)
 exportMethods(alphabetFrequency)
 exportMethods(as.character)
+exportMethods(coerce)
 exportMethods(combineIntoModstrings)
 exportMethods(combineModifications)
 exportMethods(consensusMatrix)
@@ -70,13 +71,19 @@ import(methods)
 importFrom(Biostrings,xscodes)
 importFrom(crayon,make_style)
 importFrom(grDevices,rgb)
-importFrom(stringi,stri_enc_get)
-importFrom(stringi,stri_enc_toascii)
-importFrom(stringi,stri_enc_tonative)
-importFrom(stringi,stri_enc_toutf8)
-importFrom(stringi,stri_locate_all_fixed)
-importFrom(stringi,stri_locate_all_regex)
-importFrom(stringi,stri_sub)
-importFrom(stringr,str_detect)
-importFrom(stringr,str_sub)
-importFrom(stringr,str_trim)
+importFrom(stringi,
+  stri_enc_get,
+  stri_enc_toascii,
+  stri_enc_tonative,
+  stri_enc_toutf8,
+  stri_locate_all_fixed,
+  stri_locate_all_regex,
+  stri_sub
+)
+importFrom(stringr,
+  str_detect,
+  str_pad,
+  str_remove,
+  str_sub,
+  str_trim
+)

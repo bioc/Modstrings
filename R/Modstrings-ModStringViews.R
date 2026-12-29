@@ -3,9 +3,7 @@
 NULL
 
 #' @name ModStringViews
-#' @aliases ModStringViews show,ModStringViews-method 
-#' ==,ModStringViews,ModStringViews-method ==,ModStringViews,XString-method 
-#' ==,XStringViews,ModString-method ModStringSet,ModStringViews-method
+#' @aliases ModStringViews show,ModStringViews-method ==,ModStringViews,ModStringViews-method ==,ModStringViews,XString-method ==,XStringViews,ModString-method ModStringSet,ModStringViews-method
 #' 
 #' @title The ModStringViews class extending the XStringViews class
 #' 

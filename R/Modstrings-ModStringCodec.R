@@ -38,7 +38,7 @@ MOD_DNA_BASE_CODES <- .load_mod_dictionary("inst/extdata/Mod_DNA_codes.txt")
 MOD_RNA_BASE_CODES <- .load_mod_dictionary("inst/extdata/Mod_RNA_codes.txt")
 
 ################################################################################
-# ModStringCodec is used to convert a strubg with multi byte letters into string
+# ModStringCodec is used to convert a string with multi byte letters into string
 # with one byte letters. The resulting object can then be used like a BString.
 # 
 # However, this requires the conversion during printing or export. --> see below
@@ -76,7 +76,7 @@ setClass("ModStringCodec",
 ################################################################################
 
 #' @importFrom stringi stri_enc_toutf8 stri_enc_toascii stri_enc_get 
-#' stri_enc_tonative
+#'   stri_enc_tonative
 .convert_letters_to_one_byte_codes <- function(string, codec){
   string <- stringi::stri_enc_toutf8(string)
   .check_for_invalid_letters(string, codec)

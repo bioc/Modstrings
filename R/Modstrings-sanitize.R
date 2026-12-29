@@ -32,7 +32,7 @@ NULL
 #'
 #' @examples
 #' # Modomics
-#' chr <- "AGC@"
+#' chr <- "AGC>"
 #' # Error since the @ is not in the alphabet
 #' \dontrun{
 #' seq <- ModRNAString(chr)

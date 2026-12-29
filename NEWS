@@ -18,3 +18,7 @@ Changes in version 1.3.9 (2019-03-02)
 
 Changes in version 1.13.1 (2022-08-13)
 + fixed bug in combineIntoModstrings
+
+Changes in version 1.31.1 (2026-12-29)
++ update to new MODOMICS and tRNAdb RNA modification dictioniaries. ModRNA sequences saved as objects will not work correctly anymore due to changed byte encoding.
++ MODOMICS nomenclature switched to new format breaking with previous nomenclature identifiers (7G became 2000000007G) 

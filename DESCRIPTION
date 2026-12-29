@@ -1,8 +1,8 @@
 Package: Modstrings
 Type: Package
 Title: Working with modified nucleotide sequences 
-Version: 1.31.0
-Date: 2022-12-24
+Version: 1.31.1
+Date: 2026-12-29
 Authors@R: c(person("Felix G.M.", 
                     "Ernst", 
                     email = "felix.gm.ernst@outlook.com", 
@@ -71,5 +71,6 @@ Collate:
     'utils.R'
     'zzz.R'
 VignetteBuilder: knitr
-RoxygenNote: 7.3.3
 BugReports: https://github.com/FelixErnst/Modstrings/issues
+LazyData: true
+Config/roxygen2/version: 8.1.2

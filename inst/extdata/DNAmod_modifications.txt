@@ -1,4 +1,4 @@
-name short_name abbrev originating_base
+name short_name abbrev orig_base
 5-putrescinylthymine 5pT p T
 3-methylthymine 3mT δ T
 O4-methylthymine O4meT O T

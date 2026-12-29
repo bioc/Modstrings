@@ -2,12 +2,7 @@
 NULL
 
 #' @name letterFrequency
-#' @aliases hasOnlyBaseLetters hasOnlyBaseLetters consensusString 
-#' alphabetFrequency letterFrequencyInSlidingView
-#' hasOnlyBaseLetters,ModDNAString-method
-#' hasOnlyBaseLetters,ModDNAStringSet-method
-#' hasOnlyBaseLetters,ModRNAString-method
-#' hasOnlyBaseLetters,ModRNAStringSet-method
+#' @aliases hasOnlyBaseLetters hasOnlyBaseLetters consensusString alphabetFrequency letterFrequencyInSlidingView hasOnlyBaseLetters,ModDNAString-method hasOnlyBaseLetters,ModDNAStringSet-method hasOnlyBaseLetters,ModRNAString-method hasOnlyBaseLetters,ModRNAStringSet-method
 #' 
 #' @title Calculate the frequency of letters in nucleotide sequence with 
 #' modifications, or the consensus matrix of a set of sequences

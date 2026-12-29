@@ -79,8 +79,11 @@ m1 <- ModDNAStringSet(c("AGCT`","AGCT`"))
 m1
 
 # converting to DNAStringSet
+d1 <- DNAStringSet(m1)
+d2 <- as(m1,"DNAStringSet")
+stopifnot(d1 == d2)
 
 # Constructing ModRNAStringSet containing an m6A
-m2 <- ModRNAStringSet(c("AGCU`","AGCU`"))
+m2 <- ModRNAStringSet(c("AGCUR","AGCUR"))
 m2
 }

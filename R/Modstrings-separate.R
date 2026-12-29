@@ -227,20 +227,27 @@ setMethod(
 # modifications (as values)
 .get_short_nc_lib <- function(seqtype){
   short_nc <- names(modsnomenclature(seqtype))
+  short_nc <- short_nc[short_nc!=""]
   # split into codes and the base
-  base <- regmatches(short_nc,regexpr("[AGCUX]$",short_nc))
-  code <- regmatches(short_nc,regexpr("^[^AGCUX]+",short_nc))
-  code_split <- strsplit(code,"")
+  base <- regmatches(short_nc,regexpr("[AGCUXN]$",short_nc))
+  code <- regmatches(short_nc,regexpr("^[^AGCUXN]+",short_nc))
+  code <- stringr::str_remove(code, "^20+")
+  code_split <- strsplit(code,"90")
   # methylattion are always first
-  ribo_meth <- vapply(code_split,"[",character(1),1L) == "0" &
+  ribo_meth <- lengths(code_split)>=2L & 
     vapply(code_split,"[",character(1),2L) != "0"
   ribo_meth[is.na(ribo_meth)] <- FALSE
   # assemble result lib
   lib <- as.list(short_nc)
   # add the ribometh variations
-  lib[ribo_meth] <- pc(paste0("0",base[ribo_meth]),
-                       paste0(substr(code[ribo_meth],2,length(code[ribo_meth])),
-                              base[ribo_meth]))
+  variations <- pc(paste0("90",base[ribo_meth]),
+                   paste0(substr(code[ribo_meth],2,length(code[ribo_meth])),
+                          base[ribo_meth]))
+  variations <- lapply(variations,
+                       function(vars){
+                         paste0("2",stringr::str_pad(vars,10L,pad="0"))
+                       })
+  lib[ribo_meth] <- variations
   #
   names(lib) <- short_nc
   lib
@@ -369,6 +376,22 @@ setMethod(
   ans
 }
 
+#' @importFrom stringr str_remove str_pad
+.construct_nomenclature <- function(newnc){
+  newnc <- stringr::str_remove(newnc, "^20+")
+  cmbn <- as.data.frame(t(do.call(expand.grid,rep(list(newnc),length(newnc)))))
+  f <- vapply(seq_len(ncol(cmbn)),
+              function(i){
+                any(vapply(seq_len(length(newnc)),
+                           function(j){
+                             all(cmbn[,i] == newnc[j])
+                           }, logical(1)))
+              }, logical(1))
+  cmbn <- cmbn[,which(!f)]
+  newnc <- vapply(as.list(cmbn),function(x){do.call(paste0,as.list(x))},character(1))
+  paste0("2",stringr::str_pad(newnc,9L,pad="0"))
+}
+
 # assembles a new modification from nomenclature and checks if the new type
 # is valid
 .combine_to_new_nc_ident <- function(gr, seqtype)
@@ -399,7 +422,8 @@ setMethod(
                   collapse = "")
   # order the nc base on first digit
   newnc <- newnc[order(vapply(tmp[f],"[",character(1),1L))]
-  newnc <- paste0(paste0(newnc,collapse = ""),base)
+  newnc <- .construct_nomenclature(newnc)
+  newnc <- paste0(newnc,base)
   newnc <- newnc[newnc %in% names(modsnomenclature(seqtype))]
   if(length(newnc) == 0L){
     stop("Multiple modifications found for position '",unique(start(gr)),"'.",
